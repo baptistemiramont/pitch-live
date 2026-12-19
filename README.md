@@ -7,11 +7,11 @@
   </p>
   <p>
     <a href="#features">Features</a>
-    ·
+    |
     <a href="#getting-started">Getting started</a>
-    ·
+    |
     <a href="#how-it-works">How it works</a>
-    ·
+    |
     <a href="#roadmap">Roadmap</a>
   </p>
   <p>
